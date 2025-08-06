@@ -42,6 +42,7 @@
     color: white;
     border-radius: 5px;
     border: none;
+    cursor: pointer;
 }
 
 #taskCategories {
@@ -53,6 +54,96 @@
     border-bottom: 1px solid rgb(243, 240, 240);
 }
 
+#taskCategories li {
+    cursor: pointer;
+}
+
 .tasks-container {
     border-bottom: 1px solid rgb(243, 240, 240);
+}
+
+.no-task-added {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 7%;
+    gap: 3px;
+    display: none;
+}
+
+.no-task-added h2 {
+    color: grey;
+}
+
+.no-task-added p {
+    color: lightgray;
+}
+
+.task-display {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 2rem;
+}
+
+
+input[type="checkbox"].task-checkbox {
+    height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 50%;
+    accent-color: #3B82F6;
+    appearance: none;
+    -webkit-appearance: none;
+    background: #fff;
+    border: 2px solid #3B82F6;
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+}
+
+input[type="checkbox"].task-checkbox:checked {
+    background: #3B82F6;
+    border: 2px solid #3B82F6;
+}
+
+input[type="checkbox"].task-checkbox:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #9333EA44;
+}
+
+.task-data {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.task-data input {
+    width: 5%;
+}
+
+.completed-task input {
+    background-color: green;
+}
+
+.completed-count-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgb(243, 240, 240);
+    background-color: #f1efef;
+}
+
+.completed-count-container p {
+    color: rgb(42, 40, 40)
+}
+
+.clear-completed-btn {
+    border: none;
+    color: rgb(230, 51, 51);
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
 }
